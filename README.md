@@ -1,4 +1,9 @@
+Este repositorio contiene la memoria de cálculo detallada y la plantilla automatizada en **PTC Mathcad Prime 10** para el análisis térmico de un intercambiador de calor de coraza y tubos comercial (**Serie D, Modelo TP-D4**).
+
+El proyecto valida el rendimiento térmico de un enfriador de aceite hidráulico utilizando correlaciones empíricas rigurosas, sirviendo como una herramienta reutilizable para ingeniería de detalle y académica.
+
 # Análisis Térmico de Intercambiador de Calor Casco y Tubos (Modelo TP-D4) 🌡️⚙️
+
 
 <img width="1632" height="813" alt="image" src="https://github.com/user-attachments/assets/e4ca1288-5bf3-4e7c-8449-2b3b44c7fa66" />
 
@@ -8,12 +13,6 @@
 
 <img width="803" height="793" alt="image" src="https://github.com/user-attachments/assets/cce37e96-914d-4944-920f-9e5bca21a907" />
 
-
-
-
-Este repositorio contiene la memoria de cálculo detallada y la plantilla automatizada en **PTC Mathcad Prime 10** para el análisis térmico de un intercambiador de calor de coraza y tubos comercial (**Serie D, Modelo TP-D4**).
-
-El proyecto valida el rendimiento térmico de un enfriador de aceite hidráulico utilizando correlaciones empíricas rigurosas, sirviendo como una herramienta reutilizable para ingeniería de detalle y académica.
 
 ## 📋 Descripción del Proyecto
 
